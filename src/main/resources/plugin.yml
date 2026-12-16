@@ -1,0 +1,11 @@
+name: flyingmachineguardplugin
+version: 1.0.0
+main: me.pvp.flyingmachineguardplugin.Flyingmachineguardplugin
+api-version: '1.21'
+commands:
+  fmg:
+    description: Manage Golden_aura and wand
+    permission: flyingmachineguardplugin.admin
+permissions:
+  flyingmachineguardplugin.admin:
+    default: op
